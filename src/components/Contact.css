@@ -1,0 +1,60 @@
+.contact-section {
+  text-align: center;
+}
+
+.contact-subtitle {
+  max-width: 600px;
+  margin: 12px auto 40px;
+  color: #94a3b8;
+  font-size: 16px;
+}
+
+/* Cards */
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin-bottom: 50px;
+}
+
+.contact-card {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  padding: 26px 20px;
+  border-radius: 14px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-6px);
+  border-color: #38bdf8;
+}
+
+.contact-card h3 {
+  color: #f8fafc;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.contact-card p {
+  color: #94a3b8;
+  font-size: 14px;
+  word-break: break-word;
+}
+
+/* CTA Button */
+.contact-cta a {
+  display: inline-block;
+  padding: 14px 32px;
+  background: #38bdf8;
+  color: #020617;
+  font-weight: 600;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.contact-cta a:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}

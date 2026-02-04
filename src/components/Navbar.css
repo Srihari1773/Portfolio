@@ -1,0 +1,32 @@
+.navbar {
+  background-color: #020617;
+  border-bottom: 1px solid #1e293b;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+.nav-links a {
+  margin-left: 28px;
+  font-size: 15px;
+  color: #cbd5f5;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}

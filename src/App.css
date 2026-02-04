@@ -1,0 +1,110 @@
+/* =========================
+   Global Reset
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   Theme Variables
+========================= */
+:root {
+  --bg-main: #020617;
+  --bg-section: #020617;
+  --bg-card: #0f172a;
+  --border-color: #1e293b;
+
+  --text-main: #e5e7eb;
+  --text-muted: #94a3b8;
+
+  --accent: #38bdf8;
+}
+
+/* =========================
+   Base Styles
+========================= */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+/* =========================
+   Headings
+========================= */
+h1, h2, h3 {
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 48px;
+}
+
+h2 {
+  font-size: 28px;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+/* =========================
+   Text
+========================= */
+p {
+  color: var(--text-muted);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* =========================
+   Sections
+========================= */
+section {
+  scroll-margin-top: 90px;
+  background-color: var(--bg-section);
+}
+
+.section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 90px 24px;
+}
+
+/* =========================
+   Utilities
+========================= */
+.text-center {
+  text-align: center;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  .section {
+    padding: 70px 20px;
+    
+  }
+
+}
