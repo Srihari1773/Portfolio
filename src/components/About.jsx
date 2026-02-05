@@ -8,10 +8,7 @@ const About = () => {
 
         <div className="about-content">
           <p>
-            I am a passionate Frontend Developer with strong knowledge of
-            React.js, JavaScript, HTML, and CSS. I focus on building clean,
-            responsive, and user-friendly web applications with modern UI
-            design.
+            I am a passionate Frontend Developer with strong skills in React JS, JavaScript, HTML, and CSS, focused on building responsive and user-friendly web applications. I enjoy creating clean, modern interfaces using component-based development and best coding practices. I have experience developing real-world projects that strengthen my problem-solving and technical abilities. I am a quick learner who is always eager to explore new technologies and improve my skills. My goal is to grow as a professional developer and contribute to innovative and impactful software solutions.
           </p>
 
           <div className="about-highlights">

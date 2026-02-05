@@ -12,16 +12,18 @@
   font-size: 20px;
   color: #94a3b8;
   margin-bottom: 10px;
+  font-family: "Great Vibes", cursive;
 }
 
 .hero h1 {
   font-size: 52px;
   margin-bottom: 16px;
   color: #f8fafc;
-  font-style: italic;
+  font-family: "Playfair Display", serif;
 }
 
 .hero p {
   font-size: 18px;
   color: #cbd5f5;
+  font-family: "Montserrat", sans-serif;
 }
