@@ -5,7 +5,7 @@ const Skills = () => {
   const [activeSkill, setActiveSkill] = useState("React JS");
 
   const skillContent = {
-    'ReactJS':
+    ReactJS:
       "Developed responsive single-page applications (SPA) using React JS and JSX with a component-based architecture.Built reusable functional components and managed data flow using props and useState.Handled side effects and lifecycle behavior using useEffect for API calls and dynamic updates.Implemented client-side routing using React Router for smooth navigation without page reloads.Integrated REST APIs using fetch / Axios and rendered dynamic data with proper error handling.Styled applications using CSS, Flexbox, and Grid, ensuring responsive and cross-browser compatibility.",
     JavaScript:
       " Strong understanding of JavaScript fundamentals including variables, data types, and operators.Implemented functions, loops, and conditional statements to handle application logic.Worked with arrays and objects for data storage and manipulation.Used DOM manipulation to dynamically update web page content.Handled user interactions using JavaScript events. knowledge of ES6 features such as arrow functions, spread operator, and template literals.",
